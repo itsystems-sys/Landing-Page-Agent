@@ -1,0 +1,12 @@
+{
+  "name": "landing-page-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-judging landing page generation pipeline",
+  "scripts": {
+    "capture-exemplars": "node knowledge/exemplars/capture.js"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
